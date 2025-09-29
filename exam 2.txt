@@ -1,0 +1,72 @@
+package exam;
+
+import java.util.ArrayDeque;
+import java.util.PriorityQueue;
+import java.util.Scanner;
+
+ class patient{
+	String name;
+	int priority;
+	String condition;
+	String arrivalTime;
+	
+	public patient(String name, int priority, String condition,String arrivalTime) {
+		this.name = name;
+		this.priority = priority;
+		this.condition = condition;
+		this.arrivalTime = arrivalTime;	
+	}
+	
+	public String toString() {
+		return  name +" - " + condition + " - " + " ⚠️ " +arrivalTime;
+				//[P1] Pedro Cruz - Head injury - NOW UNCONSCIOUS ⚠️ (23:52)
+	}
+	
+	
+}
+
+
+class ERQueue{
+	int size = 1;
+
+	void arrive(String pname, int priorityNum, String condition, String time) {
+		
+		System.out.println("["+size+"] "+pname +" - " + condition + " - " +time);
+		size++;
+		
+	}
+	
+	
+	void treatNext() {      // → removes and displays the next patient to be treated
+		
+	}
+	
+	void displayQueue() {  
+		//→ prints the current queue in the format below
+       
+	}
+		
+		
+		
+		
+	}
+	 
+	
+
+public class Main {
+	static Scanner sc = new Scanner(System.in);
+	
+
+	public static void main(String[] args) {
+		ERQueue er = new ERQueue();
+		
+		er.arrive("Pedro Cruz", 1, "Head injury - NOW UNCONSCIOUS ", "23:52");
+		er.arrive("Carlos Mendoza", 2, "Compound fracture - leg", "23:50");
+		er.arrive("Lisa Wang", 2, "Severe asthma attack", "23:56");
+		er.arrive("Maria Santos", 3, "Deep laceration on arm", "23:48");
+		er.arrive("Ana Lim", 4, "Sprained ankle", "23:49");
+
+		er.displayQueue();
+	}
+
+}
